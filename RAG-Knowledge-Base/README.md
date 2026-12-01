@@ -1,4 +1,4 @@
-# Week 2 - RAG Knowledge Base
+# RAG Knowledge Base
 
 ## Project Overview
 This project focuses on building an AI-powered knowledge base using Retrieval-Augmented Generation (RAG) and LangChain.
