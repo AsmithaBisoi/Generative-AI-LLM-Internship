@@ -1,7 +1,24 @@
 # Character-Level Text Generator
 
-## Project Overview
-This project focuses on building a character-level language model that generates names or short text patterns.
+## Project Description
+A simple character-level language model built using Python.
+
+## Features
+- Processes text character by character.
+- Learns character transition frequencies.
+- Generates new text using learned patterns.
+- Uses a bigram-based language model.
+
+## Technology
+- Python
+- Random
+- Collections (defaultdict and Counter)
+
+## How to Run
+
+```bash
+python character_level_lm.py
+```
 
 ## Project Status
-In Progress
+Completed
