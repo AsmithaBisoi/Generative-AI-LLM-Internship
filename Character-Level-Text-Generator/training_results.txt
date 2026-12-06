@@ -1,0 +1,76 @@
+Character-Level Bigram Language Model
+Dataset: Alice's Adventures in Wonderland
+Source: Project Gutenberg, eBook #11
+Training split: 90%
+Validation split: 10%
+Vocabulary size: 91
+Training loss: 2.4099
+Validation loss: 2.8694
+
+Ten generated samples:
+1. tuty.” owrergauthin’t ng t!” whenon Alaig ts imersat alle
+qusete ald sto o—Huig wot am d a
+Whand!” h
+
+2. (ay; o ve st
+
+
+
+
+The y t ge.” me ne an thin?” y s sey, t ucke s goore, a cexinthis aif a y ck?”
+
+
+“W
+
+3. Yous.”
+“I’sulad tont to, ge, s _ “I a thenong soue
+
+
+win’ve arlis!”
+
+
+
+
+
+
+
+The prs Al touat onet as 
+
+4. •VI Ifid
+
+
+glin’tou_phoucly she thave Ald n tryothe aitrp, engoishit theche pit as g parechead Al Ki
+
+5. ù “an bine “Alou’ve ththos! rs ld * cth outher st fry saly t serasher wind s, t as wne thevese_wise 
+
+6. 9Mo d thame in f wifryowaithe oveen g  ce; d Mo alyped ht tan All t hale.) I
+
+
+Tulindite lexerg ate 
+
+7. ’me,’te hedd rmuthe
+“I’s!” Sor, w!” athasaththan: t nof—juto he brestthowid sold rclithithe l toouck
+
+8. Vid  “Wecet s  spy, mice
+
+gho nong t quce t t alaryonoshes ge-foricr-skerl—Mose lid etoddid,
+
+“I t,
+
+
+9. “Pied ashe he n: sato * ut. (I’d!” Mo Sh rs! t s,” ow the?” irery,” herer “ar “Lil qus igevedeat cea
+
+10. ; Qugour—Focet acand
+
+
+
+
+
+
+
+
+
+Ancedeknd
+y se ithariners Ithotlly he t
+o icous oitstl, s te wo bes t 
+
