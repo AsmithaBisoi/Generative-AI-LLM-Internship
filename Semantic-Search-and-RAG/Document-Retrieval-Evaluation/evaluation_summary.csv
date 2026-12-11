@@ -1,0 +1,21 @@
+question,chunk_size,answer_found,comments
+What is RAG?,500,Partial,Retrieved passages discuss RAG but do not clearly define it
+What is RAG?,1000,Yes,Page 5 explains the three-step RAG workflow
+Limitations of LLMs,500,No,Retrieved passages are mostly references
+Limitations of LLMs,1000,No,Retrieved passage is mostly references
+Main focus of survey,500,Partial,Page 2 contains survey contribution information
+Main focus of survey,1000,No,Retrieved passages focus on evaluation limitations
+Types of retrieval methods,500,Yes,Pages 5 and 12 explain four retrieval fusion types
+Types of retrieval methods,1000,Partial,Retrieved passages discuss retrieval factors and chunking
+How retrieval improves responses,500,No,Retrieved passages are mostly references
+How retrieval improves responses,1000,Partial,Some information relates to retrieval and language-model performance
+Applications of RAG,500,No,Retrieved passages are mostly references or introductory material
+Applications of RAG,1000,Partial,Retrieved passage discusses retrieval-aware generator approaches
+RAG evaluation,500,Yes,Pages 29 32 and 34 discuss evaluation
+RAG evaluation,1000,Yes,Page 29 discusses RAG evaluation
+Role of external knowledge,500,Yes,Pages 37 and 39 discuss external knowledge
+Role of external knowledge,1000,Yes,Pages 37 39 and 42 discuss external knowledge
+RAG deployment challenges,500,Yes,Page 38 discusses production deployment constraints
+RAG deployment challenges,1000,Partial,Retrieved passages do not directly explain deployment challenges
+Domain-specific knowledge,500,Yes,Pages 2 and 33 discuss specialized knowledge
+Domain-specific knowledge,1000,Not available,Results not visible in the pasted CSV

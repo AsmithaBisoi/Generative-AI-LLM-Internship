@@ -1,0 +1,1022 @@
+DOCUMENT RETRIEVAL EVALUATION
+==================================================
+
+Chunk size: 500
+Question: What is Retrieval-Augmented Generation (RAG)?
+Retrieved page: 40
+Similarity score: 0.6706
+Passage: Iterative Retrieval.Beyond single-round
+retrieval, many RAG systems employ multi-hop or iterative retrieval strategies to
+gather retrieved information incrementally. For example, decomposing a complex
+question into sub-queries, or reformulating queries based on initial retrieval results.
+40
+--------------------------------------------------
+
+Chunk size: 500
+Question: What is Retrieval-Augmented Generation (RAG)?
+Retrieved page: 21
+Similarity score: 0.6676
+Passage: benefit from mechanisms that reduce over-reliance on any single passage, such as
+document-level marginalization (as in RAG’s latent document variable) (Lewis
+et al. 2020), filter unrelated retrieval (Chen et al. 2026), or training-time exposure
+to mixed-quality retrieval (e.g., Atlas, Self-RAG) (Izacard et al. 2023; Asai et al.
+2024).
+• Efficiency under Retrieval-Augmented Inference.RAG often increases
+latency due to the retrieval and the increasing generation cost with longer
+prompts. Thus, inf
+--------------------------------------------------
+
+Chunk size: 500
+Question: What is Retrieval-Augmented Generation (RAG)?
+Retrieved page: 20
+Similarity score: 0.6446
+Passage: tectural
+optimizations such as RMSNorm (Zhang and Sennrich 2019), rotary position embed-
+ding (RoPE) (Su et al. 2024a), and grouped-query attention (GQA) (Ainslie et al.
+2023), which are especially relevant in RAG because retrieval may increase the input
+length and amplify inference-time memory/latency costs.
+5.1 Architectural Requirements for Effective RAG
+A generator is “RAG-effective” only when its architecture and training make it both
+capable of ingesting retrieved information and willing t
+--------------------------------------------------
+
+Chunk size: 500
+Question: What are the limitations of large language models?
+Retrieved page: 50
+Similarity score: 0.6288
+Passage: Ganesh P, Chen Y, Lou X, et al (2021) Compressing large-scale transformer-based
+models: A case study on BERT. Transactions of the Association for Computational
+Linguistics 9:1061–1080
+Gao L, Dai Z, Pasupat P, et al (2023a) RARR: researching and revising what language
+models say, using language models. In: Proceedings of the 61st Annual Meeting
+of the Association for Computational Linguistics (ACL), pp 16477–16508, https:
+//doi.org/10.18653/V1/2023.ACL-LONG.910
+Gao T, Yao X, Chen D (2021) Simcse:
+--------------------------------------------------
+
+Chunk size: 500
+Question: What are the limitations of large language models?
+Retrieved page: 51
+Similarity score: 0.6232
+Passage: 23) Memory matters: The need to improve
+long-term memory in llm-agents. In: Proceedings of the AAAI Symposium Series,
+pp 277–280
+He Q, Wang Y, Wang W (2024) Can language models act as knowledge bases at scale?
+CoRR abs/2402.14273
+Hoffmann J, Borgeaud S, Mensch A, et al (2022) Training compute-optimal large
+language models. CoRR abs/2203.15556
+Hofst¨ atter S, Chen J, Raman K, et al (2023) Fid-light: Efficient and effective retrieval-
+augmented text generation. In: Proceedings of the 46th Internat
+--------------------------------------------------
+
+Chunk size: 500
+Question: What are the limitations of large language models?
+Retrieved page: 66
+Similarity score: 0.6158
+Passage: distillation for pre-trained language models. In: Proceedings of the 61st
+Annual Meeting of the Association for Computational Linguistics (ACL), pp 1128–
+1136
+Zhang N, Yao Y, Tian B, et al (2024) A comprehensive study of knowledge editing
+for large language models. CoRR abs/2401.01286
+Zhang Z, Dai Q, Bo X, et al (2025) A survey on the memory mechanism of
+large language model-based agents. ACM Transactions on Information Systems
+66
+--------------------------------------------------
+
+Chunk size: 500
+Question: What is the main focus of this survey?
+Retrieved page: 2
+Similarity score: 0.3431
+Passage: s dis-
+tinct perspectives and deeper technical insights, as summarized in Table 1. The main
+contributions of this survey are as follows:
+2
+--------------------------------------------------
+
+Chunk size: 500
+Question: What is the main focus of this survey?
+Retrieved page: 30
+Similarity score: 0.3274
+Passage: against
+hallucinations (Park and Lee 2024; ES et al. 2024).Answer Relevanceassesses whether
+the response addresses the user’s query and remains on-topic, whileAnswer Correct-
+nessmeasures factual accuracy against a ground truth answer (Friel et al. 2024). These
+dimensions are conceptually distinct: an answer can be faithful to retrieved informa-
+tion yet factually incorrect if the information itself is wrong, underscoring the need
+for comprehensive evaluation across all three.
+End-to-End Robustn
+--------------------------------------------------
+
+Chunk size: 500
+Question: What is the main focus of this survey?
+Retrieved page: 25
+Similarity score: 0.3068
+Passage: retrieved facts leak
+into the summary and reduce faithfulness, (2) retrieval accuracy, where the summa-
+rization task often requires document-level retrievals which may occur semantic drift
+issues, and (iii) copy bias that harms abstraction and can even import contradictions
+from noisy retrievals.
+6.4 Question Answering
+Task Characteristics.Question Answering (QA) is a fundamental task in NLP
+that involves building systems capable of automatically answering human questions
+in natural language.
+--------------------------------------------------
+
+Chunk size: 500
+Question: What are the different types of information retrieval methods?
+Retrieved page: 5
+Similarity score: 0.6054
+Passage: he vector database, etc. The retrieval
+quality refers to how relevant the information can be retrieved, which involves chunk
+representation learning, advanced ANN search algorithms, etc.
+Retrieval Fusionsaim to leverage the retrieved information to augment the
+generation. These retrieval fusions can be categorized into four major types: query-
+based fusion, logits-based fusion, latent fusion, and parametric fusion. The query-based
+fusion augments inputs with retrievals before feeding them into t
+--------------------------------------------------
+
+Chunk size: 500
+Question: What are the different types of information retrieval methods?
+Retrieved page: 12
+Similarity score: 0.5611
+Passage: space complexity isO(k·d).
+4 Retrieval Fusions
+Retrieval fusions refer to how to leverage the retrieved information to improve gen-
+erators’ performance. Basically, there are four types of retrieval fusions: query-based
+fusions, logits-based fusions, latent fusions, and parametric fusions.
+4.1 Query-based Fusion
+The simplest and most direct retrieval fusion is query-based fusion, which integrates
+the retrieved information with input queries to generate responses. The query-based
+fusion can be f
+--------------------------------------------------
+
+Chunk size: 500
+Question: What are the different types of information retrieval methods?
+Retrieved page: 45
+Similarity score: 0.5297
+Passage: knowledge bases. https://docs.aws.amazon.com/bedrock/latest/userguide/
+kb-how-retrieval.html, accessed: 2026-03-04
+Anil R, Borgeaud S, Wu Y, et al (2023) Gemini: A family of highly capable multimodal
+models. CoRR abs/2312.11805
+Arefeen MA, Debnath B, Chakradhar S (2024) Leancontext: Cost-efficient domain-
+specific question answering using llms. Natural Language Processing Journal
+7:100065. https://doi.org/10.1016/J.NLP.2024.100065
+Asai A, Wu Z, Wang Y, et al (2024) Self-rag: Learning to retriev
+--------------------------------------------------
+
+Chunk size: 500
+Question: How can retrieval improve language model responses?
+Retrieved page: 63
+Similarity score: 0.7391
+Passage: eshing large language models
+with search engine augmentation. In: Findings of the Association for Compu-
+tational Linguistics: ACL, pp 13697–13720, https://doi.org/10.18653/V1/2024.
+FINDINGS-ACL.813
+Wang B, Ping W, Xu P, et al (2023a) Shall we pretrain autoregressive language models
+with retrieval? A comprehensive study. In: Proceedings of the 2023 Conference on
+Empirical Methods in Natural Language Processing (EMNLP), pp 7763–7786
+Wang B, Ping W, McAfee L, et al (2024a) Instructretro: Instructi
+--------------------------------------------------
+
+Chunk size: 500
+Question: How can retrieval improve language model responses?
+Retrieved page: 59
+Similarity score: 0.6903
+Passage: CoRR abs/2510.14337. https://doi.org/10.48550/ARXIV.2510.14337
+Park S, Lee J (2024) Toward robust ralms: Revealing the impact of imperfect
+retrieval on retrieval-augmented language models. Transactions of the Association
+for Computational Linguistics 12:1686–1702
+Peng X, Qin C, Chen Z, et al (2025) UNIDOC-BENCH: A unified benchmark for
+document-centric multimodal RAG. CoRR abs/2510.03663
+Petroni F, Rockt¨ aschel T, Riedel S, et al (2019) Language models as knowledge bases?
+In: Proceedings of th
+--------------------------------------------------
+
+Chunk size: 500
+Question: How can retrieval improve language model responses?
+Retrieved page: 61
+Similarity score: 0.6811
+Passage: ion for
+Computational Linguistics (ACL). Association for Computational Linguistics, pp
+7881–7892
+Shao Z, Gong Y, Shen Y, et al (2023) Enhancing retrieval-augmented large language
+models with iterative retrieval-generation synergy. In: Findings of the Association
+for Computational Linguistics: EMNLP, pp 9248–9274
+Shen M, Umar M, Maeng K, et al (2024) Towards understanding systems trade-offs
+in retrieval-augmented generation model inference. CoRR abs/2412.11854
+Shi W, Min S, Yasunaga M, et al (202
+--------------------------------------------------
+
+Chunk size: 500
+Question: What are the applications of Retrieval-Augmented Generation?
+Retrieved page: 65
+Similarity score: 0.6795
+Passage: 8325–38341
+Yan S, Gu J, Zhu Y, et al (2024) Corrective retrieval augmented generation. CoRR
+abs/2401.15884
+Yang A, Yang B, Hui B, et al (2024a) Qwen2 technical report. CoRR abs/2407.10671
+Yang A, Yang B, Zhang B, et al (2024b) Qwen2.5 technical report. CoRR
+abs/2412.15115
+65
+--------------------------------------------------
+
+Chunk size: 500
+Question: What are the applications of Retrieval-Augmented Generation?
+Retrieved page: 53
+Similarity score: 0.6622
+Passage: NLP), pp 5468–5477
+Jiang W, Zhang S, Han B, et al (2024b) Piperag: Fast retrieval-augmented generation
+via algorithm-system co-design. CoRR abs/2403.05676
+Jiang W, Subramanian S, Graves C, et al (2025) RAGO: systematic performance
+optimization for retrieval-augmented generation serving. In: Proceedings of the 52nd
+Annual International Symposium on Computer Architecture (ISCA), pp 974–989
+Jiang Z, Xu FF, Gao L, et al (2023b) Active retrieval augmented generation. In:
+Proceedings of the 2023 Confe
+--------------------------------------------------
+
+Chunk size: 500
+Question: What are the applications of Retrieval-Augmented Generation?
+Retrieved page: 1
+Similarity score: 0.6348
+Passage: Retrieval-Augmented Generation for Natural
+Language Processing: A Survey
+Shangyu Wu1,2, Ying Xiong 2†, Yufei Cui 3, Haolun Wu 3, Can
+Chen3, Ye Yuan 3, Lianming Huang 1, Xue Liu 2, Tei-Wei Kuo 4,
+Nan Guan 1, Chun Jason Xue 2
+1City University of Hong Kong.
+2Mohamed bin Zayed University of Artificial Intelligence.
+3McGill University, Mila.
+4National Taiwan University.
+†Corresponding author.
+Abstract
+Large language models (LLMs) have achieved strong empirical performance in
+various fields, benefitin
+--------------------------------------------------
+
+Chunk size: 500
+Question: How can RAG systems be evaluated?
+Retrieved page: 34
+Similarity score: 0.6968
+Passage: al. 2024; Friel et al. 2024). Future evaluation suites should further close
+the gaps in (i) diagnostic error attribution, (ii) efficiency–cost reporting under real-
+istic serving constraints, (iii) multimodal and structured retrieval, and (iv) temporal
+freshness. A robust evaluation suite is not only an assessment instrument but also
+a development roadmap for building RAG systems that are reliable, efficient, and
+trustworthy.
+8 RAG Training and KB Update
+This section introduces RAG training, whi
+--------------------------------------------------
+
+Chunk size: 500
+Question: How can RAG systems be evaluated?
+Retrieved page: 29
+Similarity score: 0.6477
+Passage: is section provides a comprehensive taxonomy of RAG-specific
+metrics, analyzes fundamental evaluation challenges, compares prevailing methodolo-
+gies, and critically examines the limitations of existing benchmarks to illuminate paths
+for future work.
+29
+--------------------------------------------------
+
+Chunk size: 500
+Question: How can RAG systems be evaluated?
+Retrieved page: 32
+Similarity score: 0.6238
+Passage: on Methodologies
+RAG systems can be evaluated using a spectrum of methodologies, each trading off
+validity, cost, and scalability. In practice, robust assessment often combines multiple
+methods rather than relying on a single score.
+Human Evaluation:The traditional gold standard, where trained annotators
+rate dimensions such as fluency, factual correctness, relevance, and faithfulness/-
+grounding to the retrieved information. When carefully designed with clear rubrics
+and quality control, it off
+--------------------------------------------------
+
+Chunk size: 500
+Question: What is the role of external knowledge in RAG?
+Retrieved page: 37
+Similarity score: 0.5629
+Passage: Using RAG to Retrieve from External Memory.LLM-based agents can uti-
+lize RAG to access and retrieve information from their own external memory (Hatalis
+et al. 2023; Zhang et al. 2025; Mei et al. 2024). This external memory serves as
+a knowledge base that the agent can draw upon to enhance its understanding and
+decision-making. When faced with a query or a task, the agent retrieves relevant mem-
+ory items and integrates them into the generation process of the LLM. This allows
+the agent to produc
+--------------------------------------------------
+
+Chunk size: 500
+Question: What is the role of external knowledge in RAG?
+Retrieved page: 39
+Similarity score: 0.5547
+Passage: 10.1 Security and Privacy Considerations for RAG
+RAG improves factuality by grounding generation in external data sources, but it also
+introduces new security and privacy risks because the retrieval database (e.g., doc-
+ument store or vector database) becomes an additional trust boundary and attack
+surface. Recent studies show that manipulating or contaminating the knowledge base
+can directly steer downstream generation, indicating that RAG security cannot be
+reduced to the base LLM’s safety alo
+--------------------------------------------------
+
+Chunk size: 500
+Question: What is the role of external knowledge in RAG?
+Retrieved page: 42
+Similarity score: 0.552
+Passage: question from two angles. First, we compare RAG and long-context
+LLMs as competing paradigms, analyzing their relative strengths and weaknesses.
+Second, we explore how RAG can complement long-context LLMs to achieve further
+improvements, rather than being rendered obsolete.
+RAG vs. Long-Context LLMs as Competing ParadigmsRecent studies
+have compared the performance of RAG systems and long-context LLMs across various
+tasks. Hui et al. (Hui et al. 2024) demonstrate that on free-form or knowledge-
+--------------------------------------------------
+
+Chunk size: 500
+Question: What challenges exist when deploying RAG systems?
+Retrieved page: 38
+Similarity score: 0.7054
+Passage: these tools represent a shift from bespoke RAG implementations to standardized,
+reusable, and often language-agnostic development paradigms.
+9.3 Deployment Considerations for Production RAG
+Although the RAG pattern is conceptually simple, production systems face multi-
+dimensional constraints, including retrieval quality, scalability, token/context budgets,
+latency, security/governance, and evaluation/observability (Microsoft 2026b). In this
+section, we will discuss the deployment considerations
+--------------------------------------------------
+
+Chunk size: 500
+Question: What challenges exist when deploying RAG systems?
+Retrieved page: 30
+Similarity score: 0.6057
+Passage: to answer when retrieved information is insufficient),Information Integration(synthe-
+sizing multiple retrieved information pieces), andCounterfactual Robustness(resisting
+misleading information). Recent benchmarks such as RaLLe (Hoshi et al. 2023) provide
+targeted datasets to stress-test these capabilities.
+System-Level Efficiencycaptures operational considerations that determine
+deployability. Beyond answer quality, practical RAG systems must satisfy con-
+straints onlatency(particularly tail l
+--------------------------------------------------
+
+Chunk size: 500
+Question: What challenges exist when deploying RAG systems?
+Retrieved page: 30
+Similarity score: 0.6009
+Passage: eyond answer quality, practical RAG systems must satisfy con-
+straints onlatency(particularly tail latencies such as p95 and p99, as well as
+time-to-first-token),cost(e.g., USD per query),throughput(queries per second
+under fixed service-level objectives), andmemory footprint(including index size and
+cache overhead). These metrics enable bottleneck attribution and guide architectural
+choices. For instance, ACIN (Wornow et al. 2024) reports per-query costs, ReFu-
+sion (Wu et al. 2024) demonstrate
+--------------------------------------------------
+
+Chunk size: 500
+Question: Why is domain-specific knowledge important for RAG?
+Retrieved page: 42
+Similarity score: 0.6001
+Passage: question from two angles. First, we compare RAG and long-context
+LLMs as competing paradigms, analyzing their relative strengths and weaknesses.
+Second, we explore how RAG can complement long-context LLMs to achieve further
+improvements, rather than being rendered obsolete.
+RAG vs. Long-Context LLMs as Competing ParadigmsRecent studies
+have compared the performance of RAG systems and long-context LLMs across various
+tasks. Hui et al. (Hui et al. 2024) demonstrate that on free-form or knowledge-
+--------------------------------------------------
+
+Chunk size: 500
+Question: Why is domain-specific knowledge important for RAG?
+Retrieved page: 2
+Similarity score: 0.5809
+Passage: urthermore, RAG addresses the issue of knowledge staleness
+by updating the external database allows the model to leverage current information
+without costly retraining. Similarly, domain-specific expertise can be imparted by con-
+structing and integrating a specialized KB, effectively adapting a general-purpose LLM
+to specialized tasks. Consequently, RAG plays a pivotal role in enhancing the accuracy,
+adaptability, and reliability of LLMs across a broad spectrum of applications.
+Contributions.Th
+--------------------------------------------------
+
+Chunk size: 500
+Question: Why is domain-specific knowledge important for RAG?
+Retrieved page: 33
+Similarity score: 0.5755
+Passage: these datasets are valuable for controlled benchmarking, they weakly reflect primary
+production settings where RAG is deployed over dynamic, proprietary, or domain-
+specific knowledge bases (e.g., continuously updated technical documentation, internal
+corporate wikis, ticketing systems, or policy repositories). The domain-focused bench-
+marks and corpora such as TechQA (Castelli et al. 2020), MIRAGE for medical RAG
+(Xiong et al. 2024), and RAGBench with industry corpora such as user manuals (Fri
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What is Retrieval-Augmented Generation (RAG)?
+Retrieved page: 5
+Similarity score: 0.6069
+Passage: 2024)) offer strong capabilities but cannot
+be deployed locally. Open-weight pretrained LLMs, such as Mistral (Jiang et al. 2023a),
+Qwen (Yang et al. 2024a,b), DeepSeek (DeepSeek-AI 2025), and Llama (Touvron
+et al. 2023a,b; Team 2024), provide flexibility for local deployment. Retrieval-aware
+generators (e.g., RETRO (Borgeaud et al. 2022; Wang et al. 2024a), Enc-Dec (Li
+et al. 2022b)) are specifically designed to incorporate retrieved information through
+dedicated fusion mechanisms.
+The workflow of the RAG system involves three steps: 1) retrieving the relevant
+information from the external KB based on the given input query; 2) fusing the
+retrieved information with inputs or intermediate states based on the retrieval fusion;
+3) making predictions by generators based on the input query and corresponding
+retrievals.
+3 Retriever
+Figure 2 shows the two stages for using the retriever, which involve first building the
+retriever and then querying the retriever. The following sections will in
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What is Retrieval-Augmented Generation (RAG)?
+Retrieved page: 20
+Similarity score: 0.5794
+Passage: and are dominated by decoder-only LLMs such as GPT-series (Radford et al. 2018,
+2019; Brown et al. 2020; OpenAI 2023), Llama-series (Touvron et al. 2023a,b; Team
+2024), Gemini/Gemma (Anil et al. 2023; Reid et al. 2024; Mesnard et al. 2024),
+DeepSeek (DeepSeek-AI 2025), Qwen series (Yang et al. 2024a,b), and Mistral/Mix-
+tral (Jiang et al. 2023a, 2024a). These generators typically incorporate architectural
+optimizations such as RMSNorm (Zhang and Sennrich 2019), rotary position embed-
+ding (RoPE) (Su et al. 2024a), and grouped-query attention (GQA) (Ainslie et al.
+2023), which are especially relevant in RAG because retrieval may increase the input
+length and amplify inference-time memory/latency costs.
+5.1 Architectural Requirements for Effective RAG
+A generator is “RAG-effective” only when its architecture and training make it both
+capable of ingesting retrieved information and willing to use it. We summarize key
+requirements and their architectural implications:
+• Information Capacity
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What is Retrieval-Augmented Generation (RAG)?
+Retrieved page: 3
+Similarity score: 0.5729
+Passage: ions 3 and 4 then delve into the tech-
+nical details of retrievers and retrieval fusion mechanisms, respectively. Section 5
+examines the generator component. Subsequently, Section 6 reviews the techniques
+employed in representative NLP tasks. Section 7 introduces evaluation methodolo-
+gies and benchmarks for RAG systems. Section 8 discusses training paradigms for
+RAG, distinguishing between configurations with and without dynamic knowledge
+integration. Section 9 surveys RAG deployment in practical NLP scenarios. Section 10
+identifies promising directions for future research, and Section 11 concludes the paper.
+1Tutorial codes are available on https://github.com/luffy06/RAG-Tutorials
+3
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What are the limitations of large language models?
+Retrieved page: 51
+Similarity score: 0.6231
+Passage: Linguistics: ACL, pp 10896–10912
+Guu K, Lee K, Tung Z, et al (2020) Retrieval augmented language model pre-training.
+In: Proceedings of the 37th International Conference on Machine Learning (ICML),
+pp 3929–3938
+Harris D, Harris S (2010) Digital design and computer architecture. Morgan Kaufmann
+Harris ZS (1954) Distributional structure. Word 10(2-3):146–162
+Hatalis K, Christou D, Myers J, et al (2023) Memory matters: The need to improve
+long-term memory in llm-agents. In: Proceedings of the AAAI Symposium Series,
+pp 277–280
+He Q, Wang Y, Wang W (2024) Can language models act as knowledge bases at scale?
+CoRR abs/2402.14273
+Hoffmann J, Borgeaud S, Mensch A, et al (2022) Training compute-optimal large
+language models. CoRR abs/2203.15556
+Hofst¨ atter S, Chen J, Raman K, et al (2023) Fid-light: Efficient and effective retrieval-
+augmented text generation. In: Proceedings of the 46th International ACM SIGIR
+Conference on Research and Development in Information Retrieval (SIGIR). ACM,
+pp 143
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What are the limitations of large language models?
+Retrieved page: 64
+Similarity score: 0.6027
+Passage: pp 2614–2627
+Wang L, Ma C, Feng X, et al (2024b) A survey on large language model based
+autonomous agents. Frontiers in Computer Science 18(6):186345
+Wang S, Xu Y, Fang Y, et al (2022) Training data is more valuable than you think:
+A simple and effective method by retrieving from training data. In: Proceedings of
+the 60th Annual Meeting of the Association for Computational Linguistics (ACL),
+pp 3170–3179
+Wang S, Zhu Y, Liu H, et al (2025a) Knowledge editing for large language models: A
+survey. ACM Computing Surveys 57(3):59:1–59:37
+Wang W, Dong L, Cheng H, et al (2023b) Augmenting language models with long-term
+memory. In: Advances in Neural Information Processing Systems 36 (NeurIPS)
+Wang W, Zou W, Min J (2025b) Solving LLM repetition problem in production: A
+comprehensive study of multiple solutions. CoRR abs/2512.04419. https://doi.org/
+10.48550/ARXIV.2512.04419
+Wang X, Jiang Y, Bach N, et al (2021b) Improving named entity recognition by
+external context retrieving and cooperative l
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What are the limitations of large language models?
+Retrieved page: 66
+Similarity score: 0.5943
+Passage: uage model to
+be a doctor. In: Findings of the Association for Computational Linguistics: EMNLP,
+pp 10859–10885
+Zhang J, Muhamed A, Anantharaman A, et al (2023b) Reaugkd: Retrieval-augmented
+knowledge distillation for pre-trained language models. In: Proceedings of the 61st
+Annual Meeting of the Association for Computational Linguistics (ACL), pp 1128–
+1136
+Zhang N, Yao Y, Tian B, et al (2024) A comprehensive study of knowledge editing
+for large language models. CoRR abs/2401.01286
+Zhang Z, Dai Q, Bo X, et al (2025) A survey on the memory mechanism of
+large language model-based agents. ACM Transactions on Information Systems
+66
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What is the main focus of this survey?
+Retrieved page: 31
+Similarity score: 0.3102
+Passage: miting the
+interpretability of empirical results. (Yue et al. 2023; Li et al. 2024b)
+A third challenge concerns the correlation of automatic metrics with human
+judgment. In open-ended RAG and other long-form generation settings, traditional
+lexical-overlap metrics such as BLEU and ROUGE are often unreliable proxies for
+human-perceived answer quality: meta-evaluation studies report weak or inconsis-
+tent correlations with human ratings on key dimensions like coherence and relevance.
+Overlap-based scoring can also be misleading for certain question answering or machine
+reading comprehension answer types (e.g., yes/no or entity-list questions) (Fabbri
+et al. 2021; Sellam et al. 2020). Moreover, recent RAG-specific analyses note that
+n-gram–based metrics may work for short answers but fail to capture fine-grained qual-
+ity differences in longer, multi-claim responses, motivating more diagnostic evaluation
+protocols (Ru et al. 2024). These limitations have contributed to a shift toward mode
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What is the main focus of this survey?
+Retrieved page: 32
+Similarity score: 0.3098
+Passage: son and principled iteration (Yu et al.
+2024).
+Over-Reliance on Static, Wikipedia-Centric Knowledge.A large fraction of
+widely-used QA/RAG benchmarks are ultimately grounded in snapshots of Wikipedia
+(e.g., Natural Questions (Kwiatkowski et al. 2019), HotpotQA (Yang et al. 2018)),
+where questions are annotated against specific Wikipedia pages or paragraphs. While
+32
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What is the main focus of this survey?
+Retrieved page: 30
+Similarity score: 0.3013
+Passage: 7.1 A Taxonomy of RAG Evaluation
+Table 3 provides a consolidated overview of RAG evaluation metrics, organized by
+evaluation focus. We categories them into four evaluation focus, including retrieval
+quality, generation performance, end-to-end robustness, and system-level efficiency.
+Retrieval Qualityassesses the quality of the retrieved context.Context Rel-
+evance, the primary dimension here, encompasses traditional information retrieval
+metrics—such as Precision@k, Recall@k, and NDCG—that measure the topical
+alignment between retrieved passages and the query.
+Generation Performancefocuses on the final output across three distinct
+dimensions.Answer Faithfulness(or Groundedness) measures whether the generated
+answer is entirely supported by the provided context, serving as a critical guard against
+hallucinations (Park and Lee 2024; ES et al. 2024).Answer Relevanceassesses whether
+the response addresses the user’s query and remains on-topic, whileAnswer Correct-
+nessmeasures factual accu
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What are the different types of information retrieval methods?
+Retrieved page: 40
+Similarity score: 0.4963
+Passage: distance (Gunawardana and Shani 2009), task-specific metrics such as opti-
+mal transport distance (Cui et al. 2023) have been shown to better capture nuanced
+relevance in specific domain scenarios. Finally, the choice of ANN search algorithm
+(e.g., HNSW (Malkov and Yashunin 2020), IVF-PQ (J´ egou et al. 2011)) introduces
+a trade-off between search speed and accuracy; tuning its parameters directly affects
+both the precision of retrieved results and system latency.
+Semantic Drift in Multi-hop or Iterative Retrieval.Beyond single-round
+retrieval, many RAG systems employ multi-hop or iterative retrieval strategies to
+gather retrieved information incrementally. For example, decomposing a complex
+question into sub-queries, or reformulating queries based on initial retrieval results.
+40
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What are the different types of information retrieval methods?
+Retrieved page: 40
+Similarity score: 0.4874
+Passage: rs (e.g., key representation, embedding models) and the key
+challenges in multi-hop or iterative retrieval settings (e.g., semantic drift).
+Improving Single-Round Retrieval Quality.For each retrieval, four key fac-
+tors collectively determine the quality of retrieved results. The first is the key choice
+in retriever, which should be aligned with the downstream task. For example, for QA
+tasks, adopting the question itself as the key is an intuitive yet effective choice. The
+second factor is the embedding model, which converts text into vector representa-
+tions. General-purpose models like BERT (Devlin et al. 2019) or RoBERTa (Liu et al.
+2019) may suffice for broad domains, but adapting the encoder to the target domain
+can substantially improve semantic matching. Third, the similarity metric used to
+compare query and key embeddings plays a critical role. Beyond standard cosine or
+Euclidean distance (Gunawardana and Shani 2009), task-specific metrics such as opti-
+mal transport distance (
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What are the different types of information retrieval methods?
+Retrieved page: 6
+Similarity score: 0.4835
+Passage: 0.28 0.97 ⋯
+0.83 0.75 0.33 0.65 ⋯
+0.57 0.51 0.31 0.59 ⋯
+0.98 0.93 0.64 0.54 ⋯
+0.10 0.15 0.64 0.07 ⋯
+0.39 0.68 0.01 0.10 ⋯
+0.87 0.95 0.25 0.20 ⋯
+Embeddings
+Chunking Encoding
+Vector Database
+Indexing
+Datastore
+Building
+(b) Querying the retriever.
+where did they film …
+who does annie …
+when was puerto …
+Batch Queries Encoding Query Embeddings
+0.17 0.45 0.60 0.10 ⋯
+0.24 0.55 0.37 0.62 ⋯
+0.64 0.61 0.90 0.08 ⋯
+ANN Search
+Key Ids
+⋯
+⋯
+⋯
+Top-K Neighbors
+⋯
+⋯
+⋯
+Final Retrievals
+Post-
+processing504 519 995 𝑁𝑁1
+1 𝑁𝑁2
+1
+𝑁𝑁1
+2 𝑁𝑁2
+2
+𝑁𝑁1
+3 𝑁𝑁2
+3
+𝑁𝑁1
+1 𝑁𝑁5
+1
+𝑁𝑁2
+2 𝑁𝑁1
+2
+𝑁𝑁3
+3 𝑁𝑁2
+3
+Fig. 2Two stages of using the retriever.
+3.1.1 Chunking Corpus
+Chunking techniques generally refer to dividing large documents into small text
+chunks (Muszynska 2016; Ishiwatari et al. 2017; Gong et al. 2020; Borgeaud et al. 2022;
+Chen et al. 2022a), which is an indispensable key step in the process of building the
+retriever. The intuitions behind chunking techniques are, (1) The texts or embeddings
+used for the indexing sho
+--------------------------------------------------
+
+Chunk size: 1000
+Question: How can retrieval improve language model responses?
+Retrieved page: 23
+Similarity score: 0.6988
+Passage: training stage. Besides, Doostmohammadi et al. (Doostmohammadi et al. 2023)
+focus on pre-training models with a semantic retriever (BM25) and achieve a better
+language modeling performance.
+Challenges and Failure Modes.A main challenge in retrieval-augmented lan-
+guage modeling is that the performance is highly sensitive to the retrieval quality. This
+23
+--------------------------------------------------
+
+Chunk size: 1000
+Question: How can retrieval improve language model responses?
+Retrieved page: 61
+Similarity score: 0.6768
+Passage: Dess` ı R, et al (2023) Toolformer: Language models can teach
+themselves to use tools. In: Advances in Neural Information Processing Systems 36
+(NeurIPS)
+Sellam T, Das D, Parikh AP (2020) BLEURT: learning robust metrics for text
+generation. In: Proceedings of the 58th Annual Meeting of the Association for
+Computational Linguistics (ACL). Association for Computational Linguistics, pp
+7881–7892
+Shao Z, Gong Y, Shen Y, et al (2023) Enhancing retrieval-augmented large language
+models with iterative retrieval-generation synergy. In: Findings of the Association
+for Computational Linguistics: EMNLP, pp 9248–9274
+Shen M, Umar M, Maeng K, et al (2024) Towards understanding systems trade-offs
+in retrieval-augmented generation model inference. CoRR abs/2412.11854
+Shi W, Min S, Yasunaga M, et al (2024) REPLUG: retrieval-augmented black-box
+language models. In: Proceedings of the 2024 Conference of the North Ameri-
+can Chapter of the Association for Computational Linguistics: Human Language
+Techno
+--------------------------------------------------
+
+Chunk size: 1000
+Question: How can retrieval improve language model responses?
+Retrieved page: 63
+Similarity score: 0.6625
+Passage: ang B, Ping W, Xu P, et al (2023a) Shall we pretrain autoregressive language models
+with retrieval? A comprehensive study. In: Proceedings of the 2023 Conference on
+Empirical Methods in Natural Language Processing (EMNLP), pp 7763–7786
+Wang B, Ping W, McAfee L, et al (2024a) Instructretro: Instruction tuning post
+retrieval-augmented pretraining. In: Proceedings of the Forty-first International
+Conference on Machine Learning (ICML), pp 51255–51272
+Wang J, Yi X, Guo R, et al (2021a) Milvus: A purpose-built vector data management
+system. In: SIGMOD ’21: International Conference on Management of Data. ACM,
+63
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What are the applications of Retrieval-Augmented Generation?
+Retrieved page: 21
+Similarity score: 0.608
+Passage: tyle and grounding, (ii) add adapters (e.g., LoRA) or tool-
+use interfaces, and (iii) experiment with retrieval-aware training curricula (e.g.,
+instruction tuning with retrieved information). The trade-off is that model qual-
+ity, safety alignment, and multilingual robustness may lag proprietary systems at
+equal compute budgets, and finetuning introduces data/compute requirements.
+• Retrieval-Native/Retrieval-Aware Generators.These models explicitly
+integrate retrieval into model design and/or pretraining. Representative fam-
+ilies include: (a) seq2seq RAG generators such as RAG (Lewis et al. 2020)
+and FiD (Izacard and Grave 2021), (b) retrieval-augmented pretraining such as
+REALM (Guu et al. 2020) and Atlas (Izacard et al. 2023), (c) retrieval-enhanced
+decoder-only designs such as RETRO with chunked cross-attention over retrieved
+neighbors (Borgeaud et al. 2022), and (d) non-parametric memory augmenta-
+tion such as kNN-LM (Khandelwal et al. 2020). These approaches typically
+yield stro
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What are the applications of Retrieval-Augmented Generation?
+Retrieved page: 62
+Similarity score: 0.6033
+Passage: :1–17
+Spotify (2017) Annoy. Software, URL https://github.com/spotify/annoy
+Spring (2026) Retrieval augmented generation-spring ai. https://docs.spring.io/
+spring-ai/reference/api/retrieval-augmented-generation.html, accessed: 2026-03-04
+Su J, Ahmed MHM, Lu Y, et al (2024a) Roformer: Enhanced transformer with rotary
+position embedding. Neurocomputing 568:127063
+Su W, Tang Y, Ai Q, et al (2024b) DRAGIN: dynamic retrieval augmented generation
+based on the real-time information needs of large language models. In: Proceed-
+ings of the 62nd Annual Meeting of the Association for Computational Linguistics
+(ACL), pp 12991–13013, https://doi.org/10.18653/V1/2024.ACL-LONG.702
+Su W, Tang Y, Ai Q, et al (2025a) Parametric retrieval augmented generation. In:
+Proceedings of the 48th International ACM SIGIR Conference on Research and
+Development in Information Retrieval (SIGIR), pp 1240–1250
+Su Y, Collier N (2023) Contrastive search is what you need for neural text generation.
+Transactions on Machine
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What are the applications of Retrieval-Augmented Generation?
+Retrieved page: 21
+Similarity score: 0.5494
+Passage: benefit from mechanisms that reduce over-reliance on any single passage, such as
+document-level marginalization (as in RAG’s latent document variable) (Lewis
+et al. 2020), filter unrelated retrieval (Chen et al. 2026), or training-time exposure
+to mixed-quality retrieval (e.g., Atlas, Self-RAG) (Izacard et al. 2023; Asai et al.
+2024).
+• Efficiency under Retrieval-Augmented Inference.RAG often increases
+latency due to the retrieval and the increasing generation cost with longer
+prompts. Thus, inference-optimized attention designs are practically important:
+GQA reduces KV-cache overhead while preserving quality (Ainslie et al. 2023);
+DeepSeek-V2 compresses KV cache via Multi-head Latent Attention (MLA) and
+adopts MoE for economical scaling (DeepSeek-AI 2025).
+5.2 Generator Types
+From an architectural and deployment standpoint, generators in RAG can be
+categorized more informatively than “open vs. closed”:
+• Proprietary/API LLMs.Examples include GPT-4 (OpenAI 2023) and Gem-
+ini (Anil et a
+--------------------------------------------------
+
+Chunk size: 1000
+Question: How can RAG systems be evaluated?
+Retrieved page: 29
+Similarity score: 0.5898
+Passage: ately
+synthesize this knowledge into a coherent response. Consequently, effective evalua-
+tion must disentangle these contributions while also assessing the integrated system’s
+end-to-end efficacy. This section provides a comprehensive taxonomy of RAG-specific
+metrics, analyzes fundamental evaluation challenges, compares prevailing methodolo-
+gies, and critically examines the limitations of existing benchmarks to illuminate paths
+for future work.
+29
+--------------------------------------------------
+
+Chunk size: 1000
+Question: How can RAG systems be evaluated?
+Retrieved page: 5
+Similarity score: 0.5454
+Passage: 2024)) offer strong capabilities but cannot
+be deployed locally. Open-weight pretrained LLMs, such as Mistral (Jiang et al. 2023a),
+Qwen (Yang et al. 2024a,b), DeepSeek (DeepSeek-AI 2025), and Llama (Touvron
+et al. 2023a,b; Team 2024), provide flexibility for local deployment. Retrieval-aware
+generators (e.g., RETRO (Borgeaud et al. 2022; Wang et al. 2024a), Enc-Dec (Li
+et al. 2022b)) are specifically designed to incorporate retrieved information through
+dedicated fusion mechanisms.
+The workflow of the RAG system involves three steps: 1) retrieving the relevant
+information from the external KB based on the given input query; 2) fusing the
+retrieved information with inputs or intermediate states based on the retrieval fusion;
+3) making predictions by generators based on the input query and corresponding
+retrievals.
+3 Retriever
+Figure 2 shows the two stages for using the retriever, which involve first building the
+retriever and then querying the retriever. The following sections will in
+--------------------------------------------------
+
+Chunk size: 1000
+Question: How can RAG systems be evaluated?
+Retrieved page: 3
+Similarity score: 0.5205
+Passage: ions 3 and 4 then delve into the tech-
+nical details of retrievers and retrieval fusion mechanisms, respectively. Section 5
+examines the generator component. Subsequently, Section 6 reviews the techniques
+employed in representative NLP tasks. Section 7 introduces evaluation methodolo-
+gies and benchmarks for RAG systems. Section 8 discusses training paradigms for
+RAG, distinguishing between configurations with and without dynamic knowledge
+integration. Section 9 surveys RAG deployment in practical NLP scenarios. Section 10
+identifies promising directions for future research, and Section 11 concludes the paper.
+1Tutorial codes are available on https://github.com/luffy06/RAG-Tutorials
+3
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What is the role of external knowledge in RAG?
+Retrieved page: 39
+Similarity score: 0.5534
+Passage: 10.1 Security and Privacy Considerations for RAG
+RAG improves factuality by grounding generation in external data sources, but it also
+introduces new security and privacy risks because the retrieval database (e.g., doc-
+ument store or vector database) becomes an additional trust boundary and attack
+surface. Recent studies show that manipulating or contaminating the knowledge base
+can directly steer downstream generation, indicating that RAG security cannot be
+reduced to the base LLM’s safety alone (Zou et al. 2025). In practice, design choices dis-
+cussed earlier, such as retrieving larger top-ksets, adopting early-fusion concatenation,
+or using query rewriting in query-based fusion, may amplify exposure by increasing
+the amount of external content injected into the model context, thereby enlarging the
+attack surface.
+Privacy Risks of External Knowledge Bases.RAG systems typically store
+either raw documents, embeddings, or both. A common assumption is that embed-
+dings are “safe” repre
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What is the role of external knowledge in RAG?
+Retrieved page: 42
+Similarity score: 0.5334
+Passage: lity.
+10.5 RAG vs. Long-Context LLMs
+The emergence of long-context LLMs, capable of processing millions of tokens in a
+single forward pass, has raised a fundamental question: does RAG still matter when
+the model can directly inject the context of the entire knowledge base? This section
+examines this question from two angles. First, we compare RAG and long-context
+LLMs as competing paradigms, analyzing their relative strengths and weaknesses.
+Second, we explore how RAG can complement long-context LLMs to achieve further
+improvements, rather than being rendered obsolete.
+RAG vs. Long-Context LLMs as Competing ParadigmsRecent studies
+have compared the performance of RAG systems and long-context LLMs across various
+tasks. Hui et al. (Hui et al. 2024) demonstrate that on free-form or knowledge-based
+tasks (e.g., paper-based and wiki-based QA), both paradigms perform similarly. How-
+ever, on tasks requiring numerical reasoning (e.g., financial QA), long-context LLMs
+underperform compared to
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What is the role of external knowledge in RAG?
+Retrieved page: 37
+Similarity score: 0.5126
+Passage: Using RAG to Retrieve from External Memory.LLM-based agents can uti-
+lize RAG to access and retrieve information from their own external memory (Hatalis
+et al. 2023; Zhang et al. 2025; Mei et al. 2024). This external memory serves as
+a knowledge base that the agent can draw upon to enhance its understanding and
+decision-making. When faced with a query or a task, the agent retrieves relevant mem-
+ory items and integrates them into the generation process of the LLM. This allows
+the agent to produce responses or solutions informed by a wider range of knowledge,
+leading to more accurate and contextually relevant outcomes.
+Using Tools and RAG for Up-to-Date Information.In addition to retrieving
+information from its own memory, an agent can use tools to acquire fresh informa-
+tion, which is useful for tasks requiring up-to-date knowledge (e.g., market and policy
+updates) (Schick et al. 2023). In enterprise settings, such retrieval is often implemented
+via governed interfaces (e.g., enterpris
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What challenges exist when deploying RAG systems?
+Retrieved page: 5
+Similarity score: 0.5487
+Passage: 2024)) offer strong capabilities but cannot
+be deployed locally. Open-weight pretrained LLMs, such as Mistral (Jiang et al. 2023a),
+Qwen (Yang et al. 2024a,b), DeepSeek (DeepSeek-AI 2025), and Llama (Touvron
+et al. 2023a,b; Team 2024), provide flexibility for local deployment. Retrieval-aware
+generators (e.g., RETRO (Borgeaud et al. 2022; Wang et al. 2024a), Enc-Dec (Li
+et al. 2022b)) are specifically designed to incorporate retrieved information through
+dedicated fusion mechanisms.
+The workflow of the RAG system involves three steps: 1) retrieving the relevant
+information from the external KB based on the given input query; 2) fusing the
+retrieved information with inputs or intermediate states based on the retrieval fusion;
+3) making predictions by generators based on the input query and corresponding
+retrievals.
+3 Retriever
+Figure 2 shows the two stages for using the retriever, which involve first building the
+retriever and then querying the retriever. The following sections will in
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What challenges exist when deploying RAG systems?
+Retrieved page: 44
+Similarity score: 0.5255
+Passage: provided a
+novel taxonomy of fusion methods with structured comparisons across accessibility,
+efficiency, and use cases. We further examined RAG applications across diverse NLP
+tasks and discussed evaluation methodologies and benchmark limitations. Training
+paradigms with and without knowledge base updates were also analyzed. Finally, we
+explored industrial deployment considerations and identified emerging challenges and
+future directions, such as security or graph-based retrieval. We hope this survey serves
+as a practical guide for researchers and practitioners advancing RAG systems.
+12 Statements and Declarations
+12.1 Authors’ Contribution
+S.W. and Y.X., wrote and significantly revised the main manuscript. Y.C., H.W.,
+C.C., and Y.Y. drafted several sections. S.W., Y.X., Y.C., H.W., C.C., Y.Y, L.H,
+X.L, T.K, N.G, and C.X participated in the main investigation and the design of the
+paper’s structure. All authors participated in designing and refining the methodology.
+All authors revie
+--------------------------------------------------
+
+Chunk size: 1000
+Question: What challenges exist when deploying RAG systems?
+Retrieved page: 3
+Similarity score: 0.5111
+Passage: ions 3 and 4 then delve into the tech-
+nical details of retrievers and retrieval fusion mechanisms, respectively. Section 5
+examines the generator component. Subsequently, Section 6 reviews the techniques
+employed in representative NLP tasks. Section 7 introduces evaluation methodolo-
+gies and benchmarks for RAG systems. Section 8 discusses training paradigms for
+RAG, distinguishing between configurations with and without dynamic knowledge
+integration. Section 9 surveys RAG deployment in practical NLP scenarios. Section 10
+identifies promising directions for future research, and Section 11 concludes the paper.
+1Tutorial codes are available on https://github.com/luffy06/RAG-Tutorials
+3
+--------------------------------------------------
+
+Chunk size: 1000
+Question: Why is domain-specific knowledge important for RAG?
+Retrieved page: 42
+Similarity score: 0.5867
+Passage: lity.
+10.5 RAG vs. Long-Context LLMs
+The emergence of long-context LLMs, capable of processing millions of tokens in a
+single forward pass, has raised a fundamental question: does RAG still matter when
+the model can directly inject the context of the entire knowledge base? This section
+examines this question from two angles. First, we compare RAG and long-context
+LLMs as competing paradigms, analyzing their relative strengths and weaknesses.
+Second, we explore how RAG can complement long-context LLMs to achieve further
+improvements, rather than being rendered obsolete.
+RAG vs. Long-Context LLMs as Competing ParadigmsRecent studies
+have compared the performance of RAG systems and long-context LLMs across various
+tasks. Hui et al. (Hui et al. 2024) demonstrate that on free-form or knowledge-based
+tasks (e.g., paper-based and wiki-based QA), both paradigms perform similarly. How-
+ever, on tasks requiring numerical reasoning (e.g., financial QA), long-context LLMs
+underperform compared to
+--------------------------------------------------
+
+Chunk size: 1000
+Question: Why is domain-specific knowledge important for RAG?
+Retrieved page: 39
+Similarity score: 0.5446
+Passage: 10.1 Security and Privacy Considerations for RAG
+RAG improves factuality by grounding generation in external data sources, but it also
+introduces new security and privacy risks because the retrieval database (e.g., doc-
+ument store or vector database) becomes an additional trust boundary and attack
+surface. Recent studies show that manipulating or contaminating the knowledge base
+can directly steer downstream generation, indicating that RAG security cannot be
+reduced to the base LLM’s safety alone (Zou et al. 2025). In practice, design choices dis-
+cussed earlier, such as retrieving larger top-ksets, adopting early-fusion concatenation,
+or using query rewriting in query-based fusion, may amplify exposure by increasing
+the amount of external content injected into the model context, thereby enlarging the
+attack surface.
+Privacy Risks of External Knowledge Bases.RAG systems typically store
+either raw documents, embeddings, or both. A common assumption is that embed-
+dings are “safe” repre
+--------------------------------------------------
+
+Chunk size: 1000
+Question: Why is domain-specific knowledge important for RAG?
+Retrieved page: 33
+Similarity score: 0.5337
+Passage: these datasets are valuable for controlled benchmarking, they weakly reflect primary
+production settings where RAG is deployed over dynamic, proprietary, or domain-
+specific knowledge bases (e.g., continuously updated technical documentation, internal
+corporate wikis, ticketing systems, or policy repositories). The domain-focused bench-
+marks and corpora such as TechQA (Castelli et al. 2020), MIRAGE for medical RAG
+(Xiong et al. 2024), and RAGBench with industry corpora such as user manuals (Friel
+et al. 2024) broaden coverage beyond Wikipedia, but overall benchmark diversity is
+still limited and often fails to capture the full variability of enterprise data and update
+dynamics.
+Lack of Fine-Grained, Diagnostic Benchmarks.Many benchmarks collapse
+performance into a single aggregate score, which is insufficient for debugging mod-
+ular RAG pipelines. A key missing capability is diagnostic evaluation that supports
+error attribution: distinguishing whether a failure is caused by retrieval
+--------------------------------------------------
+
