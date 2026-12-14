@@ -1,0 +1,50 @@
+[
+    {
+        "question": "What is Generative AI?",
+        "answer": "Generative AI is artificial intelligence that creates new content such as text, images, audio, and code."
+    },
+    {
+        "question": "What is an LLM?",
+        "answer": "An LLM is a Large Language Model trained on large amounts of text to understand and generate human language."
+    },
+    {
+        "question": "What is fine-tuning?",
+        "answer": "Fine-tuning is the process of further training a pre-trained model on a specific dataset to improve its performance on a particular task."
+    },
+    {
+        "question": "What is LoRA?",
+        "answer": "LoRA stands for Low-Rank Adaptation. It is a parameter-efficient fine-tuning technique that trains a small number of additional parameters instead of updating all model weights."
+    },
+    {
+        "question": "What is QLoRA?",
+        "answer": "QLoRA is a fine-tuning technique that combines quantization and LoRA to reduce memory usage while adapting a large language model."
+    },
+    {
+        "question": "What is tokenization?",
+        "answer": "Tokenization is the process of splitting text into smaller units called tokens that a language model can process."
+    },
+    {
+        "question": "What is NLP?",
+        "answer": "Natural Language Processing is a field of AI that enables computers to understand, process, and generate human language."
+    },
+    {
+        "question": "What is a transformer model?",
+        "answer": "A transformer is a neural network architecture that uses attention mechanisms to process and understand relationships between tokens."
+    },
+    {
+        "question": "What is an embedding?",
+        "answer": "An embedding is a numerical representation of text or other data that captures meaningful information."
+    },
+    {
+        "question": "What is prompt engineering?",
+        "answer": "Prompt engineering is the practice of designing effective instructions or prompts to guide an AI model toward useful outputs."
+    },
+    {
+        "question": "What is RAG?",
+        "answer": "Retrieval-Augmented Generation combines information retrieval with text generation to help an AI model answer questions using external knowledge."
+    },
+    {
+        "question": "What is PEFT?",
+        "answer": "Parameter-Efficient Fine-Tuning is a group of techniques that adapt pre-trained models by training only a small portion of their parameters."
+    }
+]

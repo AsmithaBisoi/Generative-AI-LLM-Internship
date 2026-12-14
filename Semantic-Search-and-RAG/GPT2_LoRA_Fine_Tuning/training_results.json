@@ -1,0 +1,16 @@
+{
+    "base_model": "GPT-2",
+    "fine_tuning_method": "LoRA",
+    "dataset": "Custom Generative AI Q&A dataset",
+    "training_examples": 12,
+    "epochs": 30,
+    "trainable_parameters": 294912,
+    "total_parameters": 124734720,
+    "trainable_percentage": 0.2364,
+    "training_status": "Completed",
+    "adapter_saved": true,
+    "evaluation": {
+        "generative_ai": "Partially relevant answer with repetition",
+        "lora": "Incorrect answer; requires further training"
+    }
+}
